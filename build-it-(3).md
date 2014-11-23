@@ -1,6 +1,6 @@
 **substituting the 79L05 regulator**. 
 
-This is used as an offset for the CV inputs. A LM4040, being somewhat less noisy, will result in better ADC performance. 
+This is used as an offset for the CV inputs. A LM4040-5v, being somewhat less noisy, will result in better ADC performance. 
 
 
 **Substituting is easy:**
