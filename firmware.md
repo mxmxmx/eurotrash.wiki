@@ -16,4 +16,4 @@ You should now be able to compile + upload the eurotrash sketch.
 
 
 
-
+[next](https://github.com/mxmxmx/eurotrash/wiki/atmega)
