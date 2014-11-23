@@ -15,6 +15,8 @@ The ISP header follows the conventions, and the MISO pin (1) is marked with, wel
 
 - then run jumper wires from/to the respective pins (ISP < > arduino) (the connections can be found arduinoISP.ino file as well):
 
+the connection is as follows:
+
 - MISO  < > MISO (pin 12)
 - SCK   < > SCK   (pin 13)
 - RESET < > pin 10
