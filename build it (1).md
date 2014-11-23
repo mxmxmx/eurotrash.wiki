@@ -1,4 +1,4 @@
-# build it
+# build it - general notes.
 
 
 most of this should be straightforward, but watch out for the 0805 parts. it’s easy enough the solder them the wrong way, especially around the op amps; you can follow the values printed on the pcb – **with only a few exceptions**, namely: 
