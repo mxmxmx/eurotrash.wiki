@@ -10,16 +10,16 @@ The ISP header follows the conventions, and the MISO pin (1) is marked with, wel
 
 **let’s assume you have an arduino nano or equivalent** (ie something w/ an atmega328). You may also need: a 10uF capacitor and a breadboard (unless you have an uno or the like), 
 
-Steps:
+**Steps:**
 - Go into the arduino IDE, select your board, and upload the example sketch “arduinoISP” (in file/examples)
 
 - then run jumper wires from/to the respective pins (ISP < > arduino) (the connections can be found arduinoISP.ino file as well):
 
-MISO  < > MISO (pin 12)
-SCK   < > SCK   (pin 13)
-RESET < > pin 10
-GND   < > GND
-MOSI  < > MOSI (pin 11)
+- MISO  < > MISO (pin 12)
+- SCK   < > SCK   (pin 13)
+- RESET < > pin 10
+- GND   < > GND
+- MOSI  < > MOSI (pin 11)
 
 
 leave VCC unconnected, we’ll power up the module from the psu. Next, put the 10uf cap across the GND and RESET pins of your arduino. Power up the module, and you’re ready to flash the atmega. We do it two steps:
