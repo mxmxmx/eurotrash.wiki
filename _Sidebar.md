@@ -1,0 +1,1 @@
+[basics](https://github.com/mxmxmx/eurotrash/wiki/basics)
