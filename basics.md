@@ -1,4 +1,4 @@
-basics:
+# basics:
 
 eurotrash is a fairly simple incarnation of the pjrc ‘audio adapter’ (https://www.pjrc.com/store/teensy3_audio.html) as a eurorack module, fully compatible with the pjrc audio API (https://github.com/PaulStoffregen/Audio). 
 
