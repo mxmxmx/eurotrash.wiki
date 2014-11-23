@@ -11,3 +11,9 @@
 [6. encoders + oled](https://github.com/mxmxmx/eurotrash/wiki/build-it-(5))
 
 [7. prepare teensy](https://github.com/mxmxmx/eurotrash/wiki/build-it-(5))
+
+[8. testing/firmware](https://github.com/mxmxmx/eurotrash/wiki/firmware)
+
+[9. atmega/ISP](https://github.com/mxmxmx/eurotrash/wiki/atmega)
+
+[10. SD card](https://github.com/mxmxmx/eurotrash/wiki/SD-card)
