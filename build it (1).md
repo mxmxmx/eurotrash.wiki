@@ -18,3 +18,4 @@ most of this should be straightforward, but watch out for the 0805 parts. it’s
 - you can ignore the parts labeled “led/pd3” and “LED_R” in the upper left corner.
 
 
+[next](https://github.com/mxmxmx/eurotrash/wiki/build-it-(2))
