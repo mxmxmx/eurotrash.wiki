@@ -26,7 +26,7 @@ the connection is as follows:
 
 leave VCC unconnected, we’ll power up the module from the psu. Next, put the 10uf cap across the GND and RESET pins of your arduino. Power up the module, and you’re ready to flash the atmega. We do it two steps:
 
-**1) burn a bootloader. ** To do so, select a suitable board in tools/boards/ : nano 	will do (atmega328p, 16 MHz external). In tools/programmer/ select “arduino as isp”. Then in /tools select “Burn Bootloader”. Your arduino should start to flash its LEDs and burn the bootloader. If you get an error message, check your connections and try again.
+**1) burn a bootloader.** To do so, select a suitable board in tools/boards/ : 'nano' will do (= atmega328p, 16 MHz external). In tools/programmer/ select “arduino as isp”. Then in /tools select “Burn Bootloader”. Your arduino should start to flash its LEDs and burn the bootloader. If you get an error message, check your connections and try again.
 **2) Once the bootloader is there**, we can upload the firmware. The procedure is similar. Open the “eurotrash_serial.ino” file; then in files/ click “upload using programmer”. that’ll take a few seconds. 
 
 
