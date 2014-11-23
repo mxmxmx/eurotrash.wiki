@@ -33,3 +33,5 @@ leave VCC unconnected, we’ll power up the module from the psu. Next, put the 1
 The display should come to life now. 
 
 (The procedure using a teensy-as-ISP is similar, but the arduinoISP sketch needs to be modified a tiny bit. See http://forum.pjrc.com/threads/23574-Teensy-3-as-AVR-ISP-programmer?p=32030&viewfull=1#post32030 )
+
+[next](https://github.com/mxmxmx/eurotrash/wiki/SD-card)
