@@ -13,7 +13,8 @@ with teensy:
 
 
 
-**the spi flash. **If you use it, you’ll note the footprint is somewhat too small. Fortunately, those winbond ICs have fairly large pins, which can be bent to make things fit. For the parts labelled ‘FERR’, as mentioned you can use 10R or so resistors.
+**the spi flash.**
+If you use it, you’ll note the footprint is somewhat too small. Fortunately, those winbond ICs have fairly large pins, which can be bent to make things fit. For the parts labelled ‘FERR’, as mentioned you can use 10R or so resistors.
 
 
 
