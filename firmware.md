@@ -1,8 +1,8 @@
 #testing/firmware:
 
-- once having populated the board, plug it in,without the teensy; if nothing blows, we can proceed to flashing the firmware onto the atmega and teensy. If you want to test whether you get the right voltages, here’s a few points you want to test:
+once having populated the board, plug it in,without the teensy; if nothing blows, we can proceed to flashing the firmware onto the atmega and teensy. If you want to test whether you get the right voltages, **here’s a few points you want to test**:
 
-- right after the ADP150 (at the inductor ‘L’, for instance), you should see 3v3; at teensy VIN, you should see 5v; at the test point labelled 3v3, you should see 3v3, too; you should also see  - 5v coming out of the 79L05 resp. LM4040-5
+right after the ADP150 (at the inductor ‘L’, for instance), you should see 3v3; at teensy VIN, you should see 5v; at the test point labelled 3v3, you should see 3v3, too; you should also see  - 5v coming out of the 79L05 resp. LM4040-5
 
 
 **first, let’s test the codec is working though.** If you don’t have it already, you need to install arduino/teensyduino (https://www.pjrc.com/teensy/teensyduino.html). Make sure you install the latest version as well as the Audio API (you’ll be prompted on install to choose from several available libraries). You can also get it from github (linked above). Download the zip, unzip it and move into your arduino/libraries folder.
