@@ -11,3 +11,4 @@ As for the encoders, the mounting holes are too small for most common encoders; 
 
 ![](https://farm8.staticflickr.com/7475/15669785798_e720d67b8d_b.jpg)
 
+[next](https://github.com/mxmxmx/eurotrash/wiki/build-it-(6))
