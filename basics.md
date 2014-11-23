@@ -15,3 +15,5 @@ The remaining circuitry mainly consists in what’s required to turn this into a
 ![](https://farm8.staticflickr.com/7556/15847752621_464320a658_b.jpg)
 
 (panel courtesy of DSC)
+
+[next](https://github.com/mxmxmx/eurotrash/wiki/build-it-(1))
