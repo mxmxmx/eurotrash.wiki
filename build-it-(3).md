@@ -11,7 +11,7 @@ first, snip off the “NC” leg of the LM4040. Then connect the two remaining p
 
 when using the resistor values as indicated on the pcb, using the LM4040-5v will result in an 1.65v offset, or c. 2048 counts on the ADC; ie it’ll work as a bipolar input. If you’d prefer unipolar inputs (might be more suitable for other applications than setting the start pos/end pos in the file player), you have to substitute the four 100k input resistors with 50k as follows (or use a LM4040-10) (we’re dealing with the basic inverting op amp configuration):
 
-![](https://farm8.staticflickr.com/7463/15670946740_7630ee1e8f_z.jpg)
+![](https://farm8.staticflickr.com/7463/15670946740_691b837f1a_c.jpg)
 
 unipolar/bipolar: 
 ![](https://farm8.staticflickr.com/7557/15671377279_701a17f0af_b.jpg)
