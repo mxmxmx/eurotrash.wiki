@@ -11,7 +11,7 @@ done.
 
 - there's three menu pages per channel, they're fully independent: `L >` (resp. `R > `) = file select, `0 >` = start pos, and `eof >` = end of file/end pos. in the file menu, turn the encoder to go through the list of files (it'll wrap around when you reach the end). click to select. you'll see a little dot indicating the selected file. 
 - pushing again will take you to the "start pos" page, otherwise (ie by just turning the encoder) the "file" page remains active. pushing again will take you to the "end pos" page. pushing again, you're back in the file select menu. etc. (i've decided against displaying the CV on the display, that's mostly just confusing.)
-- start pos/end pos have a resolution of "100"; that's relative to file-size, ie the larger the chosen file, the more coarse grained the resolution. you can change that by modifying line 19 in menu.ino: `const uint8_t CTRL_RESOLUTION = 100;`
+- start pos/end pos have a resolution of "100"; that's relative to file-size, ie the larger the chosen file, the more coarse grained the resolution. you can change that by modifying line 19 in menu.ino: `const uint8_t CTRL_RESOLUTION = 100;` larger values = more resolution = more turning knobs.
 - other things you might want to change/experiment with: lines 128, 129 in eurotrash.ino determine the fade out/fade in time:
 
 `const uint8_t  FADE_IN  = 20;   // fade in  (adjust to your liking)`
