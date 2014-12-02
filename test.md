@@ -1,3 +1,23 @@
 # troubleshooting/testing/modding
 
-- we've already tested the DAC 
+- we've already tested the DAC; let's proceed to the remaining I/O.
+
+###encoders:
+
+- rotate the left encoder: you should be able to change the file name display in the top line (assuming you have valid files on your SD card); ditto for the right encoder (buttom line). pushing the encoders should allow you change the files (a little dot will show up to indicate the active file); pushing on the active file should make the next menu page appear (start pos); etc. if you can't see any files though there are valid files (wav, name with max. 8 characters) on the card, check everything is ok with your SD card socket. 
+
+###clock inputs:
+
+- patch a clock signal into the left clock input. it should trigger the file. ditto for the right channel input. if not, first thing to check out is the npn transistors.
+
+###CV inputs:
+
+- with **nothing** patched into the CV inputs, power up the module **while holding the left encoder pushed down**. on the display you should first see `L > 0` and (after a second or so) something like: `L > 2047` (unlikely you'll see the exact figure) but unless it's off by more than, say, 20 counts, you're fine. if you don't see a number approx. 2047, something's not right. to identify what, in the arduino IDE, uncomment the lines 270-275, ie the stuff beginning with `if (!ADC_cycle) Serial.println(" ||| ");` . upload the sketch again; open the serial monitor. what you **should** see is four streams of values approx. 2047. a value might flip every now and then, but not much. if some value is seriously off or fluctuating wildly, that'll be the issue. identify which ADC pin is off (16-19 or A2-A5); then trace from there to the op amp, etc.
+
+###clock outputs:
+
+- patch the clock outputs into some clockable module, like an ADRS. then patch a clock into the left input. ideally choose a short file and clock it **once** (at any rate, make sure you don't retrigger it before it's not ended). when the file has finished playing, you should see a trigger at the EOF output. repeat for the right channel. check the LM358 and surrounding resistors if that isn't working. **NOTE that presently the EOF clock signal is sent only if the file actually has played until it reached the stop position; if it's retriggered before that, no clock is put out. if you dislike the behaviour, it'll be easy to change in the firmware. 
+
+
+
+[next](https://github.com/mxmxmx/eurotrash/wiki/soft)
