@@ -18,4 +18,6 @@
 
 [10. SD card](https://github.com/mxmxmx/eurotrash/wiki/SD-card)
 
-[11. firmware](https://github.com/mxmxmx/eurotrash/wiki/soft)
+[11. testing/troubleshooting/mods](https://github.com/mxmxmx/eurotrash/wiki/test)
+
+[12. firmware](https://github.com/mxmxmx/eurotrash/wiki/soft)
