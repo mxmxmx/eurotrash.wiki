@@ -17,3 +17,5 @@
 [9. atmega/ISP](https://github.com/mxmxmx/eurotrash/wiki/atmega)
 
 [10. SD card](https://github.com/mxmxmx/eurotrash/wiki/SD-card)
+
+[11. firmware](https://github.com/mxmxmx/eurotrash/wiki/soft)
