@@ -18,7 +18,7 @@ done.
 
 `const uint16_t FADE_OUT = 200;  // fade out (ditto)` 
 
-that's in ms. lowering these values will (as the name indicates) make the files fade in and fade out in less time. note the way a 'channel' works (to ensure seamless looping) is by alternating an instance of the same file, ping pong style. ie, say you clock the left channel: it'll play file X each time it receives a trigger, it doesn't do play/stop/play/stop/etc but fadein instance A / fadeout instance B / fadein instance B / fadeout instance A. 
+- that's in ms. lowering these values will (as the name indicates) make the files fade in and fade out in less time. note the way a 'channel' works (to ensure seamless looping) is by alternating an instance of the same file, ping pong style. ie, say you clock the left channel: it'll play file X each time it receives a trigger, it doesn't do play/stop/play/stop/etc but fadein instance A / fadeout instance B / fadein instance B / fadeout instance A. 
 
 
 
