@@ -1,4 +1,4 @@
-# troubleshooting/testing/modding
+# troubleshooting/testing/mods
 
 - we've already tested the DAC; let's proceed to the remaining I/O.
 
