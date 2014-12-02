@@ -20,6 +20,9 @@
 
 - patch the clock outputs into some clockable module, like an ADRS. then patch a clock into the left input. ideally choose a short file and clock it **once** (at any rate, make sure you don't retrigger it before it's not ended). when the file has finished playing, you should see a trigger at the EOF output. repeat for the right channel. check the LM358 and surrounding resistors if that isn't working. **NOTE that presently the EOF clock signal is sent only if the file actually has played until it reached the stop position; if it's retriggered before that, no clock is put out. if you dislike the behaviour, it'll be easy to change in the firmware. 
 
+###changing CV inputs to clock inputs:
+
+- if you're will to sacrifice the CV inputs, it's possible to change any or all the CV inputs to a digital input by just changing one resistor value. if you don't like it, you can always revert it again. recall that the CV inputs are inverting op amps, offset to half the ADC range (see the little schematic [here](https://github.com/mxmxmx/eurotrash/wiki/build-it-(3))). as explained there, if you replace the 100k with a 49k9 resistor, the offset will equal 3v3, ie cover the entire range; ie the input is effectively pulled high and can be used as a digital input (it's an inverting op amp). the teensy should be able to pull off playing the 6 files (i haven't tried this myself); but the eurotrash firmware itself probably won't scale (it's streaming two files per channel, which would mean streaming 12). Obviously, too, those 6 files would have to mixed down to the two output channels.
 
 
 [next](https://github.com/mxmxmx/eurotrash/wiki/soft)
