@@ -6,5 +6,5 @@
 
 - done.
 
-[next](https://github.com/mxmxmx/eurotrash/wiki/soft)
+[next](https://github.com/mxmxmx/eurotrash/wiki/test)
 
