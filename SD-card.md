@@ -1,13 +1,13 @@
 # Final step:  The SD card. 
 
-Best to use a **class 10 card**; upload some wav files. Presently, the restrictions are 16 bit, 44.1KHz stereo; file **names should comply to the 8.3 standard**, meaning they shouldn’t have names containing more than 8 characters (excluding the “.wav’ extension). 
+- Best to use a **class 10 card**; upload some wav files. Presently, the restrictions are 16 bit, 44.1KHz stereo; file **names should comply to the 8.3 standard**, meaning they shouldn’t have names containing more than 8 characters (excluding the “.wav’ extension). 
 
-Put it into the socket. Power up the board. You should see the first file name appear on the display (in the order they were put onto the SD card).
+- Put it into the socket. Power up the board. You should see the first file name appear on the display (in the order they were put onto the SD card).
 
-done.
+- done.
 
 
-#rundown of the basic firmware + [basic] customizations
+##rundown of the basic firmware + [basic] customizations
 
 - there's three menu pages per channel, they're fully independent: `L >` (resp. `R > `) = file select, `0 >` = start pos, and `eof >` = end of file/end pos. in the file menu, turn the encoder to go through the list of files (it'll wrap around when you reach the end). click to select. you'll see a little dot indicating the selected file. 
 - pushing again will take you to the "start pos" page, otherwise (ie by just turning the encoder) the "file" page remains active. pushing again will take you to the "end pos" page. pushing again, you're back in the file select menu. etc. (i've decided against displaying the CV on the display, that's mostly just confusing.)
