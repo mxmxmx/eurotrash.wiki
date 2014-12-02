@@ -7,7 +7,7 @@ Put it into the socket. Power up the board. You should see the first file name a
 done.
 
 
-###rundown of the basic firmware + [basic] customizations
+#rundown of the basic firmware + [basic] customizations
 
 - there's three menu pages per channel, they're fully independent: `L >` (resp. `R > `) = file select, `0 >` = start pos, and `eof >` = end of file/end pos. in the file menu, turn the encoder to go through the list of files (it'll wrap around when you reach the end). click to select. you'll see a little dot indicating the selected file. 
 - pushing again will take you to the "start pos" page, otherwise (ie by just turning the encoder) the "file" page remains active. pushing again will take you to the "end pos" page. pushing again, you're back in the file select menu. etc. (i've decided against displaying the CV on the display, that's mostly just confusing.)
@@ -15,6 +15,7 @@ done.
 - other things you might want to change/experiment with: lines 128, 129 in eurotrash.ino determine the fade out/fade in time:
 
 `const uint8_t  FADE_IN  = 20;   // fade in  (adjust to your liking)`
+
 `const uint16_t FADE_OUT = 200;  // fade out (ditto)` 
 
 that's in ms. lowering these values will (as the name indicates) make the files fade in and fade out in less time. note the way a 'channel' works (to ensure seamless looping) is by alternating an instance of the same file, ping pong style. ie, say you clock the left channel: it'll play file X each time it receives a trigger, it doesn't do play/stop/play/stop/etc but fadein instance A / fadeout instance B / fadein instance B / fadeout instance A. 
