@@ -20,7 +20,7 @@ here's a little picture:
 
 ##display
 
-- i've kept things as simple/primitive as possible, so this should be easy to change. the way it basically works, is the teensy sends a command character followed by the message; the atmega parses it and adds whatever the case may be: L/R/EOF/etc. if you want to add pages, it wouldn't be difficult to expand on the scheme. take a look at menu.ino and eurotrash_serial_ino. as it stands, the message length is 9 characters, reflecting the file name convention (+ 1, the little dot). the remainders are filled in by the atmega. that could be changed, of course, too. 
+- i've kept things as simple/primitive as possible, so this should be easy to change. the way it basically works, is the teensy sends a command character followed by the message; the atmega parses it and adds whatever the case may be: L/R/EOF/etc. if you want to add pages, it wouldn't be difficult to expand on the scheme. take a look at menu.ino and eurotrash_serial_ino. as it stands, the message length is 9 characters, reflecting the file name convention (8 + 1, the little dot). the remainders are filled in by the atmega. that could be changed, of course, too. 
 
 
 
