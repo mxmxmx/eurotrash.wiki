@@ -2,9 +2,10 @@
 
 **eurorack dual mono / stereo wav player**
 
-- 16 bit / 44.1kHz / 10VPP
-- 4 CV inputs
-- 2 digital inputs, 2 digital outputs (10V)
+- 2x analogue outputs: 16 bit / 44.1kHz / 10VPP
+- 2x digital outputs (10V)
+- 4x analogue inputs: 12 bit
+- 2x digital inputs
 
 ![](https://farm8.staticflickr.com/7556/15847752621_464320a658_b.jpg)
 
