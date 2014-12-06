@@ -14,7 +14,7 @@ with teensy:
 ![](https://farm9.staticflickr.com/8563/15671537107_723369acbe_b.jpg)
 
 
-a few parts go on the top side of the board: the inductor ("L"), the ADP150, and a few caps and resistors. also two more bat54s diodes (on right hand side of the board): 
+a few parts go on the top side of the board: the inductor ("L"), the ADP150, and 2-3 caps and resistors. also two more bat54s diodes (on right hand side of the board): 
 
 ![](https://farm8.staticflickr.com/7578/15956713192_d669ec0189_z.jpg)
 
