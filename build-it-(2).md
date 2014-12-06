@@ -14,7 +14,7 @@ with teensy:
 ![](https://farm9.staticflickr.com/8563/15671537107_723369acbe_b.jpg)
 
 
-a few parts go on the top side of the board: the inductor ("L"), the ADP150, and 2-3 caps and resistors. also two more bat54s diodes (on right hand side of the board). the **10uF cap right above the ADP150** also might go on the top side, if subminiature enough. otherwise you can bend it to lie flat, so that it'll fit underneath the panel:
+a few parts go on the top side of the board: the inductor ("L"), the ADP150, and 2-3 caps and resistors. also two more bat54s diodes (on the right hand side of the board). the **10uF cap right above the ADP150** also might go on the top side, if subminiature enough. otherwise you can bend it to lie flat, so that it'll fit underneath the panel:
 
 ![](https://farm8.staticflickr.com/7578/15956713192_d669ec0189_z.jpg)
 
