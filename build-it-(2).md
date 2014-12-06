@@ -19,7 +19,7 @@ a few parts go on the top side of the board: the inductor ("L"), the ADP150, and
 ![](https://farm8.staticflickr.com/7578/15956713192_d669ec0189_z.jpg)
 
 **the spi flash.**
-If you use it, you’ll note the footprint is somewhat too small. Fortunately, those winbond ICs have fairly large pins, which can be bent to make things fit. For the parts labelled ‘FERR’, as mentioned you can use 10R or so resistors.
+If you use it, you’ll note the footprint is somewhat too small. Fortunately, those winbond ICs have fairly large pins, which can be bent to make things fit. For the parts labelled ‘FERR’, as mentioned you can use 10R or so resistors. at this point, nothing in the pjrc audio API supports it (yet), so no need to worry now. you can always install it later. (**if** your oled is removable)
 
 [next](https://github.com/mxmxmx/eurotrash/wiki/build-it-(3))
 
