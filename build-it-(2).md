@@ -11,7 +11,7 @@ here’s an image for guidance (with and without the teensy) -- note the 'precis
 ![](https://farm8.staticflickr.com/7503/15799324560_f8e384819a_b.jpg)
 
 
-with teensy attached. note the orientation!
+with teensy attached. note the orientation! the usb socket is facing toward the bottom of the module:
 
 ![](https://farm9.staticflickr.com/8563/15671537107_723369acbe_b.jpg)
 
