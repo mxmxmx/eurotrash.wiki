@@ -8,8 +8,10 @@ here’s an image for guidance (with and without the teensy) -- note the 'precis
 
 ![](https://farm8.staticflickr.com/7495/15670006080_5db096fcaf_h.jpg)
 
+![](https://farm8.staticflickr.com/7503/15799324560_f8e384819a_b.jpg)
 
-with teensy:
+
+with teensy attached. note the orientation!
 
 ![](https://farm9.staticflickr.com/8563/15671537107_723369acbe_b.jpg)
 
