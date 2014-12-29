@@ -12,8 +12,9 @@
 
 ###CV inputs:
 
-- with **nothing** patched into the CV inputs, power up the module **while holding the left encoder pushed down**. on the display you should first see `L > 0` and (after a second or so) something like: `L > 2047` (unlikely you'll see the exact figure) but unless it's off by more than, say, 50 counts, you're fine. push the **right** encoder to save; push the left one again to exit the menu.
-if you don't see a number approx. 2047, something's not right. to identify what, in the arduino IDE, uncomment the lines 270-275, ie the stuff beginning with
+- with **nothing** patched into the CV inputs, power up the module **while holding the left encoder pushed down**. on the display you should first see `L > 0` and (after a second or so) something like: `L > 2047` (unlikely you'll see the exact figure) but unless it's off by more than, say, 50 counts, you're fine. `R > save?`: push the **right** encoder to save; `R > OK`. push the left one again to exit the menu.
+
+- if you don't see a number approx. 2047, something's not right. to identify what, in the arduino IDE, uncomment the lines 270-275, ie the stuff beginning with
 
  `if (!ADC_cycle) Serial.println(" ||| ");` . upload the sketch again; open the serial monitor. what you **should** see is four streams of values approx. 2047. a value might flip every now and then, but not much. if some value is seriously off or fluctuating wildly, that'll be the issue. identify which ADC pin is off (16-19 or A2-A5); then trace from there to the op amp, etc.
 
