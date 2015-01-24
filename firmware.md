@@ -1,12 +1,20 @@
-#testing/firmware:
+#firmware:
 
-- **first, let’s test the codec is working though.** If you don’t have it already, you need to install arduino/teensyduino (https://www.pjrc.com/teensy/teensyduino.html). Make sure you install the latest version as well as the Audio API (you’ll be prompted on install to choose from several available libraries). You can also get it from github (linked above). Download the zip, unzip it and move into your arduino/libraries folder.
+- **first, let’s test the codec is working.** 
 
-- Once installed, open the arduino IDE, and open the “SamplePlayer” example; plug in the teensy, and load the sketch onto the teensy. -- you have to select “Teensy 3.1” in the Tools/Boards tab first. After the upload is completed, plug in  patch-cables  into the L and R outs; press the left encoder, you should hear sound on both outputs (a cash register type sound). if not, something isn't quite right. check the DAC first -- any bridges? the op amp -- forgot to solder a pin? resistors around the op amp: wrongly orientated?
+- 1) If you don’t have it already, you need to install the [Arduino software (1.0.6)](http://arduino.cc/en/Main/Software) as well as arduino/teensyduino (https://www.pjrc.com/teensy/teensyduino.html). Make sure you install the latest version as well as the Audio library (you’ll be prompted on install to choose from several available libraries). You can also get it from [github](https://github.com/PaulStoffregen/Audio) (recommended). in that case, download the zip (bottom right of the page), unzip it, and rename the folder: it should be called 'Audio' (rather than 'Audio-master'). next, move the folder into the arduino/libraries folder. (see [here](http://arduino.cc/en/Guide/Libraries) for further instructions)
 
-- in real life, we can’t use the official pjrc audio API (yet) unfortunately, because it doesn’t support everything we need. From the eurotrash github, you have to replace play_sd_wav.cpp and play_sd_wav.h in the Audio library folder (in your arduino libraries folder); you also need the encoder library called rotaryplus. This goes into the arduino/libraries folder as well.
+- 2) Once installed, open the arduino IDE, and open the “SamplePlayer” example; plug in the teensy with the micro usb cable, and load the sketch onto the teensy. in order to do this, **you have to select “Teensy 3.1” in the Tools/Boards tab**. also select "CPU Speed: "96Mhz (overclocked)"". then push the compile/verify button (on the far left); the sketch should compile. now upload the sketch to the board (counting from the left, that's the second menu button). After the upload is completed, plug in patch-cables  into the L and R outs; press the left encoder, you should hear sound on both outputs (a cash register type sound). if not, something isn't quite right. check the DAC first -- any bridges? the op amp -- forgot to solder a pin? resistors around the op amp: wrongly orientated?
 
-- You should now be able to compile + upload the eurotrash sketch. 
+- 3) in real life, we can’t use the official pjrc audio API (yet) unfortunately, because it doesn’t support everything we need. From the eurotrash github, download the zip and unzip it, say onto your desktop. go to the ~./eurotrash/soft/libraries folder. there's two folders in there, 'Audio' and 'RotaryPlus' (ie these two [libraries.](https://github.com/mxmxmx/eurotrash/tree/master/soft/libraries)).
+
+- 4) move RotaryPlus into your Arduino/libraries folder, like above.
+
+- 5) next, enter the ~./eurotrash/soft/libraries/Audio folder. there's two files called play_sd_wav.cpp and play_sd_wav.h (ignore the others, for the time being). you have to copy them into your Audio library folder, that is replace the two existing play_sd_wav files in that folder (ie the one you just put in your arduino libraries folder (in step 1)); 
+
+- 6)  close and restart the Arduino app. from within the app, open the eurotrash.ino sketch located in ~./eurotrash/soft/eurotrash/. You should now be able to compile + upload the eurotrash sketch:
+
+![](https://farm8.staticflickr.com/7323/16352278971_9ca1669279_b.jpg)
 
 
 
