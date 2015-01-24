@@ -1,6 +1,6 @@
 #firmware:
 
-- **first, let’s test the codec is working.** the following steps assume you have cut the Vusb trace on the teensy board (see previous page!).
+- **first, let’s test the codec is working.** (the following steps assume you have cut the Vusb trace on the teensy board - see previous page).
 
 - 1) If you don’t have it already, you need to install the [Arduino software (1.0.6)](http://arduino.cc/en/Main/Software) as well as **teensyduino** (https://www.pjrc.com/teensy/teensyduino.html). Make sure you install the latest version as well as the Audio library (you’ll be prompted on install to choose from several available libraries). You can also get it from [github](https://github.com/PaulStoffregen/Audio) (recommended). in that case, download the zip (bottom right of the page), unzip it, and rename the folder: it should be called 'Audio' (rather than 'Audio-master'). next, move the folder into the arduino/libraries folder. (see [here](http://arduino.cc/en/Guide/Libraries) for further instructions)
 
