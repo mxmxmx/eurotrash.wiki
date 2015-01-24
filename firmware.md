@@ -8,7 +8,7 @@
 
 - 3) in real life, we can’t use the official pjrc audio API (yet) unfortunately, because it doesn’t support everything we need. From the eurotrash github, download the zip and unzip it, say onto your desktop. go to the ~./eurotrash/soft/libraries folder. there's two folders in there, 'Audio' and 'RotaryPlus' (ie these two [libraries.](https://github.com/mxmxmx/eurotrash/tree/master/soft/libraries)).
 
-- 4) move RotaryPlus into your Arduino/libraries folder, like above.
+- 4) move RotaryPlus into your Arduino/libraries folder, as above (see step 1).
 
 - 5) next, enter the ~./eurotrash/soft/libraries/Audio folder. there's two files called play_sd_wav.cpp and play_sd_wav.h (ignore the others, for the time being). you have to copy them into your Audio library folder, that is replace the two existing play_sd_wav files in that folder (ie the one you just put in your arduino libraries folder (in step 1)); 
 
