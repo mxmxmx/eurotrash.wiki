@@ -6,7 +6,7 @@
 
 - 2) Once installed, open the arduino IDE, and open the “SamplePlayer” example; plug in the teensy with the micro usb cable, and load the sketch onto the teensy. in order to do this, **you have to select “Teensy 3.1” in the Tools/Boards tab**. also select "CPU Speed: "96Mhz (overclocked)"". then push the compile/verify button (on the far left); the sketch should compile. now upload the sketch to the board (counting from the left, that's the second menu button). After the upload is completed, plug in patch-cables  into the L and R outs; press the left encoder, you should hear sound on both outputs (a cash register type sound). if not, something isn't quite right. check the DAC first -- any bridges? the op amp -- forgot to solder a pin? resistors around the op amp: wrongly orientated?
 
-- 3) in real life, we can’t use the official pjrc audio API (yet) unfortunately, because it doesn’t support everything we need. From the eurotrash github, download the zip and unzip it, say onto your desktop. go to the ~./eurotrash/soft/libraries folder. there's two folders in there, 'Audio' and 'RotaryPlus' (ie these two [libraries.](https://github.com/mxmxmx/eurotrash/tree/master/soft/libraries)).
+- 3) in real life, we can’t use the official pjrc audio API (yet) unfortunately, because it doesn’t support everything we need. From the eurotrash github, download the [zip](https://github.com/mxmxmx/eurotrash/archive/master.zip) and unzip it, say onto your desktop. go to the ~./eurotrash/soft/libraries folder. there's two folders in there, 'Audio' and 'RotaryPlus' (ie these two [libraries.](https://github.com/mxmxmx/eurotrash/tree/master/soft/libraries)).
 
 - 4) move RotaryPlus into your Arduino/libraries folder, as above (see step 1).
 
