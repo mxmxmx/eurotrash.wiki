@@ -10,9 +10,9 @@
 
 [6. encoders + oled](https://github.com/mxmxmx/eurotrash/wiki/build-it-(5))
 
-[7. prepare teensy](https://github.com/mxmxmx/eurotrash/wiki/build-it-(6))
+[7. prepare teensy/testing](https://github.com/mxmxmx/eurotrash/wiki/build-it-(6))
 
-[8. testing/firmware](https://github.com/mxmxmx/eurotrash/wiki/firmware)
+[8. firmware](https://github.com/mxmxmx/eurotrash/wiki/firmware)
 
 [9. atmega/ISP](https://github.com/mxmxmx/eurotrash/wiki/atmega)
 
