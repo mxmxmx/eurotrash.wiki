@@ -7,12 +7,11 @@
 
 - next, move your wav files in that folder, cd into that folder and simply run `/path/to/folder/wav2raw`  -- that'll convert all the wav files in that folder to u-law format files (44100 Hz) with the correct headers, extension is RAW. alternatively, run `/path/to/folder/wav2raw -16` to get regular 16 bit PCM, 44100 Hz files.
 
-- copy those RAW files onto the SD card.  **remember there's only 16MB on the flash, flashing will *fail* if exceeding that.** put them in a folder called `SERFLASH`. slip the SD card back into the module.
+- copy those RAW files onto the SD card, that is, on the card, create in new folder called `SERFLASH` and put them there. **remember there's only 16MB on the flash, flashing will *fail* if exceeding that.**  slip the SD card back into the module.
 
 - final step: hold the right encoder button down when powering up the module. on the display, you should see a message saying "FLASH ok", next "Files ok"; it'll then erase the chip, flash the files and return to file select mode.
 
 - to enter the flash bank, simply long press the encoders. ie left for left channel, right for right channel.
-
 
 
 
