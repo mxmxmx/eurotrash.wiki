@@ -11,7 +11,7 @@
 
 - final step: hold the right encoder button down when powering up the module. if all went well, on the display you should see a message saying `Flash ok` followed by `Files ok`; it'll then erase the chip saying `... ERASE`; next it'll flash the files (`Flashing`); once done, it'll hopefully report `Files ok` and return to the regular file select mode.
 
-- to enter the flash bank, simply long press the encoders. ie left for left channel, right for right channel.
+- in use, to enter the flash bank, simply long press the encoders. ie left for left channel, right for right channel.
 
 
 
