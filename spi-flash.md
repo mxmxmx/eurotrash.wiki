@@ -1,10 +1,10 @@
 using the spi flash:
 
-- the pcb supports installing a SOIC spi flash, specifically Winbond W25Q256FV (unfortunately, these are wide body whereas the footprint used is regular SOIC. they *can* be soldered easily though, you just have to bend over the legs a little bit, ie towards the body of the IC). as for the parts called "FER", using 10R resistors will do. you can also use 0805 ferrites.
+- the pcb supports installing a SOIC spi flash, specifically Winbond W25Q256FV (unfortunately, these are wide body whereas on REV 1 boards the footprint used is a regular SOIC. they can be soldered no problem though, you just have to bend over the legs a little bit, ie towards the body of the IC). as for the parts called "FER", using ~ 10-100R resistors will do. you can also use 0805 ferrites.
 
 - getting files onto the spi flash presently works like so: in the ['utility' folder](https://github.com/mxmxmx/eurotrash/tree/master/soft/utility), there's a file called wav2raw.c . put in some folder and compile it using  `gcc -O2 -Wall -o wav2raw wav2raw.c` (on OSX / linux). 
 
-- next, move your wav files in that folder, remember there's only 16MB on the flash, flashing will *fail* if exceeding that. cd into that folder and simply run `/path/to/folder/wav2raw`  -- that'll convert all the wav files in that folder to the format needed, extension is RAW. 
+- next, move your wav files in that folder, remember there's only 16MB on the flash, flashing will *fail* if exceeding that. cd into that folder and simply run `/path/to/folder/wav2raw`  -- that'll convert all the wav files in that folder to u-law format files (44100 Hz), extension is RAW. alternatively, run `/path/to/folder/wav2raw -16` to get regular 16 bit PCM, 44100 Hz files.
 
 - copy those RAW files onto the SD card. put them in a folder called `SERFLASH`. slip the SD card back into the module.
 
