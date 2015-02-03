@@ -1,6 +1,5 @@
-using the spi flash:
 
-- the pcb supports installing a SOIC spi flash, specifically Winbond W25Q256FV (unfortunately, these are wide body whereas on REV 1 boards the footprint used is a regular SOIC. they can be soldered no problem though, you just have to bend over the legs a little bit, ie towards the body of the IC). as for the parts called "FER", using ~ 10-100R resistors will do. you can also use 0805 ferrites.
+- the pcb supports installing a SOIC spi flash, specifically Winbond W25Q256FV (unfortunately, these are wide body whereas REV 0 boards used a regular SOIC footprint. that's fixed now though; they can be soldered no problem even onto somewhat incorrect footprint ... you just have to bend over the legs a little bit, ie towards the body of the IC). as for the parts called "FER", using ~ 10-100R resistors will do. you can also use 0805 ferrites.
 
 - getting files onto the spi flash presently works like so: in the ['utility' folder](https://github.com/mxmxmx/eurotrash/tree/master/soft/utility), there's a file called wav2raw.c . put in some folder and compile it using  `gcc -O2 -Wall -o wav2raw wav2raw.c` (on OSX / linux). 
 
@@ -8,7 +7,7 @@ using the spi flash:
 
 - copy those RAW files onto the SD card. put them in a folder called `SERFLASH`. slip the SD card back into the module.
 
-- as a final step: hold the right encoder button down when powering up the module. on the display, you should see a message saying "FLASH ok", next "Files ok"; it'll then erase the chip, flash the files and return to file select mode.
+- final step: hold the right encoder button down when powering up the module. on the display, you should see a message saying "FLASH ok", next "Files ok"; it'll then erase the chip, flash the files and return to file select mode.
 
 - to enter the flash bank, simply long press the encoders. ie left for left channel, right for right channel.
 
