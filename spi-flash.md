@@ -5,9 +5,9 @@
 
 - getting files onto the spi flash presently works like so: in the ['utility' folder](https://github.com/mxmxmx/eurotrash/tree/master/soft/utility), there's a file called wav2raw.c . put in some folder and compile it using  `gcc -O2 -Wall -o wav2raw wav2raw.c` (on OSX / linux). 
 
-- next, move your wav files in that folder, remember there's only 16MB on the flash, flashing will *fail* if exceeding that. cd into that folder and simply run `/path/to/folder/wav2raw`  -- that'll convert all the wav files in that folder to u-law format files (44100 Hz) with the correct headers, extension is RAW. alternatively, run `/path/to/folder/wav2raw -16` to get regular 16 bit PCM, 44100 Hz files.
+- next, move your wav files in that folder, cd into that folder and simply run `/path/to/folder/wav2raw`  -- that'll convert all the wav files in that folder to u-law format files (44100 Hz) with the correct headers, extension is RAW. alternatively, run `/path/to/folder/wav2raw -16` to get regular 16 bit PCM, 44100 Hz files.
 
-- copy those RAW files onto the SD card. put them in a folder called `SERFLASH`. slip the SD card back into the module.
+- copy those RAW files onto the SD card.  **remember there's only 16MB on the flash, flashing will *fail* if exceeding that.** put them in a folder called `SERFLASH`. slip the SD card back into the module.
 
 - final step: hold the right encoder button down when powering up the module. on the display, you should see a message saying "FLASH ok", next "Files ok"; it'll then erase the chip, flash the files and return to file select mode.
 
