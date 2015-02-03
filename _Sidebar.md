@@ -21,3 +21,5 @@
 [11. testing/troubleshooting/mods](https://github.com/mxmxmx/eurotrash/wiki/test)
 
 [12. firmware](https://github.com/mxmxmx/eurotrash/wiki/soft)
+
+[13. spi flash](https://github.com/mxmxmx/eurotrash/wiki/spi-flash)
