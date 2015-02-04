@@ -3,9 +3,9 @@
 
 - as for the firmware, you'll need two additional libraries for it to compile: [PlayRawFlash15](https://github.com/mxmxmx/eurotrash/tree/master/soft/libraries/PlayRawFlash_15) and [flash_spi](https://github.com/mxmxmx/eurotrash/tree/master/soft/libraries/Audio)
 
-- getting files onto the spi flash presently works like so: in the ['utility' folder](https://github.com/mxmxmx/eurotrash/tree/master/soft/utility), there's a file called wav2raw.c . put in some folder and compile it using  `gcc -O2 -Wall -o wav2raw wav2raw.c` (on OSX / linux). 
+- getting files onto the spi flash presently works like so: in the ['utility' folder](https://github.com/mxmxmx/eurotrash/tree/master/soft/utility), there's a file called wav2raw.c . put it in some folder and compile it using  `gcc -O2 -Wall -o wav2raw wav2raw.c` (on OSX / linux). 
 
-- next, move your wav files in that folder, cd into that folder and simply run `/path/to/folder/wav2raw`  -- that'll convert all the wav files in that folder to u-law format files (44100 Hz) with the correct headers, extension is RAW. alternatively, run `/path/to/folder/wav2raw -16` to get regular 16 bit PCM, 44100 Hz files.
+- next, move your wav files to that folder, cd into that folder and simply run `/path/to/folder/wav2raw` in your terminal -- that'll convert all the wav files in that folder to u-law format files (44100 Hz) with the correct headers, extension is RAW. alternatively, run `/path/to/folder/wav2raw -16` to get regular 16 bit PCM, 44100 Hz files.
 
 - copy those RAW files onto the SD card. that is, on the card, create in new folder called `SERFLASH` and put them there. **remember there's only 16MB on the flash, flashing will *fail* if exceeding that.**  slip the SD card back into the module.
 
