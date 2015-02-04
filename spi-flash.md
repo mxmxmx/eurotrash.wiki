@@ -1,5 +1,5 @@
 
-- the module supports use of a 16 MB serial flash memory IC, specifically Winbond W25Q128FV (unfortunately, these are wide body SOIC whereas REV 0 boards used a regular SOIC-8 footprint. that's fixed now; they can be soldered no problem even onto the somewhat incorrect footprint ... you just have to bend over the legs a little bit, that is bend them towards the body of the IC). as for the parts called "FER", using ~ 10-100R resistors will do. you can also use 0805 ferrites.
+- the module supports use of a 16 MB serial flash memory IC, specifically Winbond W25Q128FV (unfortunately, these are wide body SOIC whereas REV 0 boards used a regular SOIC-8 footprint. that's fixed now; however, they can be soldered no problem even onto the somewhat incorrect footprint ... you just have to bend over the legs a little bit, ie bend them towards the body of the IC. easy). as for the parts called "FER", using ~ 10-100R resistors will do. you can also use 0805 ferrites.
 
 - as for the firmware, you'll need two additional libraries for it to compile: [PlayRawFlash15](https://github.com/mxmxmx/eurotrash/tree/master/soft/libraries/PlayRawFlash_15) and [flash_spi](https://github.com/mxmxmx/eurotrash/tree/master/soft/libraries/Audio)
 
