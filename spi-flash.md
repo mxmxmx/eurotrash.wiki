@@ -1,5 +1,5 @@
 
-- the pcb supports installing a SOIC spi flash, specifically Winbond W25Q256FV (unfortunately, these are wide body whereas REV 0 boards used a regular SOIC footprint. that's fixed now though; they can be soldered no problem even onto somewhat incorrect footprint ... you just have to bend over the legs a little bit, ie towards the body of the IC). as for the parts called "FER", using ~ 10-100R resistors will do. you can also use 0805 ferrites.
+- the pcb supports installing a SOIC spi flash, specifically Winbond W25Q128FV (unfortunately, these are wide body whereas REV 0 boards used a regular SOIC footprint. that's fixed now though; they can be soldered no problem even onto somewhat incorrect footprint ... you just have to bend over the legs a little bit, ie towards the body of the IC). as for the parts called "FER", using ~ 10-100R resistors will do. you can also use 0805 ferrites.
 
 - as for the firmware, you need two additional libraries: [PlayRawFlash15](https://github.com/mxmxmx/eurotrash/tree/master/soft/libraries/PlayRawFlash_15) and [flash_spi](https://github.com/mxmxmx/eurotrash/tree/master/soft/libraries/Audio)
 
