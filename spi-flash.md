@@ -1,7 +1,7 @@
 
 - the module supports use of a 16 MB serial flash memory IC, specifically Winbond W25Q128FV (unfortunately, these are wide body SOIC whereas REV 0 boards used a regular SOIC-8 footprint. that's fixed now; however, they can be soldered no problem even onto the somewhat incorrect footprint ... you just have to bend over the legs a little bit, ie bend them towards the body of the IC. easy). as for the parts called "FER", using ~ 10-100R resistors will do. you can also use 0805 ferrites.
 
-- as for the firmware, you'll need two additional libraries for it to compile: [PlayRawFlash13](https://github.com/mxmxmx/eurotrash/tree/master/soft/libraries/PlayRawFlash_13) and [flash_spi](https://github.com/mxmxmx/eurotrash/tree/master/soft/libraries/Audio)
+- as for the firmware, you'll need two additional libraries for it to compile: [PlayRawFlash13](https://github.com/mxmxmx/eurotrash/tree/master/soft/libraries/PlayRawFlash_13) and [flash_spi](https://github.com/mxmxmx/eurotrash/tree/master/soft/libraries/Audio).
 
 - getting files onto the spi flash presently works like so: in the ['utility' folder](https://github.com/mxmxmx/eurotrash/tree/master/soft/utility), there's a file called wav2raw.c . put it in some folder and compile it using  `gcc -O2 -Wall -o wav2raw wav2raw.c` (on OSX / linux). 
 
@@ -11,7 +11,7 @@
 
 - final step: hold the right encoder button down when powering up the module. if all went well, on the display you should see a message saying `Flash ok` followed by `Files ok`; it'll then erase the chip saying `... ERASE`; next it'll flash the files (`Flashing`); once done, it'll hopefully report `Files ok` and return to the regular file select mode.
 
-- in use, to enter the flash bank, simply long press the encoders. ie left for left channel, right for right channel.
+- in use, atm, rev0 boards can use only either memory: SD or flash; i hope to find a fix soon. to enter flash mode, push the right encoder when powering up the module. rev1 boards can use both modes simultaneously and switch between them, to enter the flash bank, simply long press the encoders. ie left for left channel, right for right channel.
 
 
 
