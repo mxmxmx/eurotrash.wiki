@@ -11,7 +11,7 @@
 
 - final step: hold the right encoder button down when powering up the module. if all went well, on the display you should see a message saying `Flash ok` followed by `Files ok`; it'll then erase the chip saying `... ERASE`; next it'll flash the files (`Flashing`); once done, it'll hopefully report `Files ok` and return to the regular file select mode.
 
-- in use, atm, rev0 boards can use only either memory: SD or flash; i hope to find a fix soon. to enter flash mode, push the right encoder when powering up the module. rev1 boards can use both modes simultaneously and switch between them, to enter the flash bank, simply long press the encoders. ie left for left channel, right for right channel.
+- in use, atm, rev0 boards can use only either memory: SD or flash; i hope to provide a fix for this soon. to enter flash mode, push the right encoder when powering up the module. rev1 boards can use both modes simultaneously and switch between them, to enter the flash bank, simply long press the encoders. ie left for left channel, right for right channel.
 
 
 
