@@ -4,6 +4,7 @@
 most of this should be straightforward, but watch out for the 0805 parts. it’s easy enough the solder them the wrong way, especially around the op amps; you can follow the values printed on the pcb – **with only a few exceptions**, namely (the following only pertains to rev0 boards): 
 
 - the two 100n caps right next to the regulators should be 10uF each (see pic below)
+
 - the unmarked diodes should be 33k resistors (see pic)
 - **the 79L05 should really be an LM4040-5**; fortunately, that’s an easy mod – see [here](https://github.com/mxmxmx/eurotrash/wiki/build-it-(3)). (it’s not a must for the wav player (at all), but for other uses, I’d recommend it). and just to make sure: it's SEVEN - **NINE** - OH - FIVE, ie a negative voltage regulator; we need **minus** 5 volt.
 
