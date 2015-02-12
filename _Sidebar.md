@@ -4,7 +4,7 @@
 
 [3. populate it](https://github.com/mxmxmx/eurotrash/wiki/build-it-(2))
 
-[4. lm4040 mod](https://github.com/mxmxmx/eurotrash/wiki/build-it-(3))
+[4. lm4040 mod (rev0 only)](https://github.com/mxmxmx/eurotrash/wiki/build-it-(3))
 
 [5. jacks](https://github.com/mxmxmx/eurotrash/wiki/build-it-(4))
 
