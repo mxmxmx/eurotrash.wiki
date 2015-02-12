@@ -10,7 +10,7 @@ The remaining circuitry mainly consists in what’s required to turn this into a
 - CV inputs: 			pins A2, A3 (ADC0/ADC1); and A4, A5 (ADC0)
 - digital outputs (eof):	pins 20, 21
 - encoder left:		        pins 4, 3 (switch: 5)		
-- encoder right: 		pins 8, 6 (switch: 15)
+- encoder right: 		pins 8, 6 (switch: 15 (rev0), 13 (rev1))
 
 ![](https://farm8.staticflickr.com/7556/15847752621_464320a658_b.jpg)
 
