@@ -8,7 +8,7 @@ most of this should be straightforward, but watch out for the 0805 parts. it’s
 - the unmarked diodes should be 33k resistors (see pic)
 - **the 79L05 should really be an LM4040-5**; fortunately, that’s an easy mod – see [here](https://github.com/mxmxmx/eurotrash/wiki/build-it-(3)). (it’s not a must for the wav player (at all), but for other uses, I’d recommend it). and just to make sure: it's SEVEN - **NINE** - OH - FIVE, ie a negative voltage regulator; we need **minus** 5 volt.
 
-- rev 1 boards are ok as is; they use the lm4040 by default.
+- rev 1 boards are ok as is; they use the lm4040 by default. so don't worry about the above.
 
 ![](https://farm9.staticflickr.com/8599/15671514777_c8984a6e13_z.jpg)
 
