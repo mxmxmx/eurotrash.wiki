@@ -7,9 +7,9 @@ As far as usage of the API is concerned, **the only differences pertain to the (
 The remaining circuitry mainly consists in what’s required to turn this into a eurorack module; being a digital module, that’s all fairly boring and generic (more info below). pin usage is as follows:
 
 - digital inputs:		pins 0, 2
-- CV inputs: 			pins A2, A3, A4, A5
+- CV inputs: 			pins A2, A3 (ADC0/ADC1); and A4, A5 (ADC0)
 - digital outputs (eof):	pins 20, 21
-- encoder left:		pins 4, 3 (switch: 5)		
+- encoder left:		        pins 4, 3 (switch: 5)		
 - encoder right: 		pins 8, 6 (switch: 15)
 
 ![](https://farm8.staticflickr.com/7556/15847752621_464320a658_b.jpg)
