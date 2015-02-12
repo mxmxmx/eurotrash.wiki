@@ -16,7 +16,7 @@ The remaining circuitry mainly consists in what’s required to turn this into a
 	
 - encoder right: 		pins 8, 6 (switch: 15 (rev0), 13 (rev1))
 
-- (*) either A2 or A3 might be used, alternatively, as a not-so-hifi DC coupled-audio input; the signal is centred at ~1.65 V. currently the AudioInputAnalog objects doesn't work for ADC1 (yet), however. 
+- (*) either A2 or A3 might be used, alternatively, as a not-so-hifi DC coupled-audio input; the signal is centred at ~1.65 V. currently the AudioInputAnalog object doesn't work for ADC1 (yet), however. 
  
 ![](https://farm8.staticflickr.com/7556/15847752621_464320a658_b.jpg)
 
