@@ -5,7 +5,7 @@
 
 ![](http://www.teensypi.com/wp-content/gallery/teensy3-0/teensy3_0cut.png)
 
-- rev1 only: you also have to remove the LED (ie, the one connected to pin 13). snip it off with the tip of your iron.
+- rev1 only: **you also have to remove the LED** (ie, the one connected to pin 13). snip it off with the tip of your iron.
 
 - now that the board is fully populated, power it up (best without the teensy); if nothing blows, we can proceed to flashing the firmware onto the atmega and teensy. If you want to test whether you get the right voltages, **here’s a few points you want to test**:
 
