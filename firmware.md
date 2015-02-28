@@ -12,9 +12,11 @@
 
 - 5) next, enter the ~./eurotrash/soft/libraries/Audio folder. there's two files called play_sd_wav.cpp and play_sd_wav.h (ignore the others, for the time being). you have to copy them into your Audio library folder, that is replace the two existing play_sd_wav files in that folder (ie the one you just put in your arduino libraries folder (in step 1)); 
 
-- 6)  close and restart the Arduino app. from within the app, open the eurotrash.ino sketch located in ~./eurotrash/soft/eurotrash/. :
+- 6)  close and restart the Arduino app. from within the app, open the eurotrash_rev0.ino resp. eurotrash_rev1.ino sketch located in ~./eurotrash/soft/eurotrash/. :
 
 ![](https://farm8.staticflickr.com/7323/16352278971_9ca1669279_b.jpg)
+
+(NB: if you don't use the SPI flash IC, I'd recommend using the rev1 sketch even with rev0. just comment out the #define REV1 at the very top and change #include <play_rawflash13.h> to #include <play_rawflash15.h>)
 
 - 7) You should now be able to compile + upload the eurotrash firmware. again,  **make sure you have selected “Teensy 3.1” in the Tools>Boards tab**. also select "CPU Speed: "96Mhz (overclocked)"" (in Tools>CPU Speed). (see step 2)
 
