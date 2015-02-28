@@ -16,7 +16,7 @@
 
 ![](https://farm8.staticflickr.com/7323/16352278971_9ca1669279_b.jpg)
 
-(NB: if you don't use the SPI flash IC, I'd recommend using the rev1 sketch even with rev0. just comment out the #define REV1 at the very top and change #include <play_rawflash13.h> to #include <play_rawflash15.h>)
+(NB: if you don't use the SPI flash IC, **I'd recommend using the rev1 sketch even with rev0**. just comment out the #define REV1 at the very top and change `#include <play_rawflash13.h>` to `#include <play_rawflash15.h>`)
 
 - 7) You should now be able to compile + upload the eurotrash firmware. again,  **make sure you have selected “Teensy 3.1” in the Tools>Boards tab**. also select "CPU Speed: "96Mhz (overclocked)"" (in Tools>CPU Speed). (see step 2)
 
