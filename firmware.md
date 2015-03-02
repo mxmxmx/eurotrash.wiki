@@ -12,9 +12,9 @@
 
 - 5) next, enter the ~./eurotrash/soft/libraries/Audio folder. there's two files called play_sd_wav.cpp and play_sd_wav.h (ignore the others, for the time being). you have to copy them into your **Audio library folder**, that is replace the two existing play_sd_wav files in that folder (ie the one you just put in your arduino libraries folder (in step 1)); 
 
-- 6)  close and restart the Arduino app. from within the app, open the eurotrash_rev0.ino resp. eurotrash_rev1.ino sketch located in ~./eurotrash/soft/eurotrash/. :
+- 6)  close and restart the Arduino app. from within the app, open the eurotrash_rev0.ino resp. eurotrash_rev1.ino sketch located in ~./eurotrash/soft/eurotrash/. things should look somewhat like so:
 
-![](https://farm8.staticflickr.com/7323/16352278971_9ca1669279_b.jpg)
+![](https://farm8.staticflickr.com/7323/16352278971_12e94d2796_b.jpg)
 
 - **NB: atm (until i / someone fixes SPIFIFO.h), use the rev1 sketch even with rev0 boards. just comment out the `#define REV1` at the very top and change `#include <play_rawflash15.h>` to `#include <play_rawflash13.h>`)**
 
