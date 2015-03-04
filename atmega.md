@@ -30,8 +30,6 @@ leave VCC unconnected, we’ll power up the module from the psu. Next, put the 1
 **2) Once the bootloader is there**, we can upload the firmware. The procedure is similar. Open the “eurotrash_serial.ino” file; then in files/ click “upload using programmer”. that’ll take a few seconds. 
 
 
-The display should come to life now. 
-
 (The procedure using a teensy-as-ISP is similar, but the arduinoISP sketch needs to be modified a tiny bit. See http://forum.pjrc.com/threads/23574-Teensy-3-as-AVR-ISP-programmer?p=32030&viewfull=1#post32030 )
 
 [next](https://github.com/mxmxmx/eurotrash/wiki/SD-card)
