@@ -25,7 +25,7 @@ most of this should be straightforward, but watch out for the 0805 parts. it’s
 
 ![](https://farm9.staticflickr.com/8594/15722684513_3c11198fc9_z.jpg)
 
-( red circle: 100R; yellow circle: optional lm4040-3 for AREF)
+( red circle: 100R; yellow circle: pad to connect optional lm4040-3 to AREF)
 
 
 [next](https://github.com/mxmxmx/eurotrash/wiki/build-it-(2))
