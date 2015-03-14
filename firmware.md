@@ -18,7 +18,8 @@
 
 - **NB: atm (until i / someone fixes SPIFIFO.h), use the rev1 sketch even with rev0 boards. just comment out the `#define REV1` at the very top and change `#include <play_rawflash15.h>` to `#include <play_rawflash13.h>`)**
 
-- 7) You should now be able to compile + upload the eurotrash firmware. again,  **make sure you have selected “Teensy 3.1” in the Tools>Boards tab**. also select "CPU Speed: "96Mhz optimized (overclocked)"" (in Tools>CPU Speed). (see step 2). **or better yet, use "120MHz optimized (overclocked)"**. To do this, you have to edit /Applications/Arduino.app/Contents/Resources/Java/hardware/teensy/boards.txt (if on OSX). just find the line where it says 120MHz and remove the # characters.
+- 7) You should now be able to compile + upload the eurotrash firmware. again,  **make sure you have selected “Teensy 3.1” in the Tools>Boards tab**. also select "CPU Speed: "96Mhz optimized (overclocked)"" (in Tools>CPU Speed). (see step 2). **or better yet, use "120MHz optimized (overclocked)"**. To do this, you have to edit /Applications/Arduino.app/Contents/Java/hardware/teensy/avr/boards.txt (if on OSX). just find the line where it says 120MHz and remove the # characters. while you're at it, you may also want to change the optimization flag to -O2:
+`teensy31.menu.speed.120opt.build.flags.optimize=-O2`
 
 
 
