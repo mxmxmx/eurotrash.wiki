@@ -14,7 +14,7 @@
 
 - 6)  close and restart the Arduino app. from within the app, open the eurotrash_flash.ino sketch located in ~./eurotrash/soft/eurotrash/. things should look somewhat like so:
 
-![](https://farm8.staticflickr.com/7323/16352278971_4ae027d91d_b.jpg)
+![](https://farm8.staticflickr.com/7323/16352278971_ac24c0255a_b.jpg)
 
 - **now, depending on which board revision you have, uncomment line #19 in eurotrash_flash.ino : 
 
