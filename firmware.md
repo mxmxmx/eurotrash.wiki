@@ -16,7 +16,7 @@
 
 ![](https://farm8.staticflickr.com/7323/16352278971_ac24c0255a_b.jpg)
 
-- **now, depending on which board revision you have, uncomment line #19 in eurotrash_flash.ino : 
+- **now, depending on which board revision you have, uncomment line #19 in eurotrash_flash.ino**: 
 
 `//#define REV1  // uncomment if using rev 1 boards**` 
 
