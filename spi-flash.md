@@ -4,7 +4,7 @@
 - to use it, we use two additional libraries: SerialFlash and 
 play_serial_raw -- also see the [firmware](https://github.com/mxmxmx/eurotrash/wiki/firmware) page. the firmware tries to use the flash by default; it if can't detect one, it'll disable the second bank.
 
-- **getting files onto the spi flash presently works like so** (remember it's only 16MB):  
+# **getting files onto the spi flash presently works like so** (remember it's only 16MB):  
 
 - 0) if you've used the flash before (with older firmware) or use it for the first time, erase it first. atm, you can do that by using EraseEverything.ino, which comes with SerialFlash: open the arduino IDE, go to examples>SerialFlash>EraseEverything. next, make sure line #6 matches your board: 
 
