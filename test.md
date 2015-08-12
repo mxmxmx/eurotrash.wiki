@@ -4,7 +4,7 @@
 
 ###CV inputs:
 
-- before everything else, calibrate the CV offset. files won't play properly otherwise. with **nothing** patched into the CV inputs, power up the module **while holding the left encoder pushed down**. on the display you should first see `L > 0` and (after a second or so) something like: `L > 2047` (unlikely you'll see the exact figure) but unless it's off by more than, say, 50 counts, you're fine. `R > save?`: push the **right** encoder to save; `R > OK`. push the left encoder once more to exit the menu.
+- before everything else, calibrate the CV offset. files won't play properly otherwise. calibration is easy: with **nothing** patched into the CV inputs, power up the module **while holding the left encoder pushed down**. on the display you should first see `L > 0` and (after a second or so) something like: `L > 2047` (unlikely you'll see the exact figure) but unless it's off by more than, say, 50 counts, you're fine. `R > save?`: push the **right** encoder to save; `R > OK`. push the left encoder once more to exit the menu.
 
 - if you don't see a number 2047 +/- 50, something's not right. check the solder joints on the TL074 op amp and, if using the LM4040, whether you soldered it correctly (can you see -5V at the anode?). to further identify what/where things go wrong, in the code/arduino IDE, uncomment lines 270-275 in eurotrash.ino, ie the stuff beginning with
 
