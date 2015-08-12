@@ -2,22 +2,21 @@
 
 - we've already tested the DAC; let's proceed to the remaining I/O.
 
-###encoders:
-
-- rotate the left encoder: you should be able to change the file name display in the top line (assuming you have valid files on your SD card); ditto for the right encoder (buttom line). pushing the encoders should allow you change the files (a little dot will show up to indicate the active file); pushing on the active file should make the next menu page appear (start pos); etc. if you can't see any files though there are valid files (wav, name with max. 8 characters) on the card, check everything is ok with your SD card socket. 
-
-###clock inputs:
-
-- patch a clock signal into the left clock input. it should trigger the file. ditto for the right channel input. if not, first thing to check out are your wav files: are their names displayed correctly, but nothing is playing? if so, your headers might be a bit funny ( =  incompatible with the API). try re-exporting the files with audacity (which is 0$ and known to work); next thing to check are the npn transistors.
-
 ###CV inputs:
 
-- with **nothing** patched into the CV inputs, power up the module **while holding the left encoder pushed down**. on the display you should first see `L > 0` and (after a second or so) something like: `L > 2047` (unlikely you'll see the exact figure) but unless it's off by more than, say, 50 counts, you're fine. `R > save?`: push the **right** encoder to save; `R > OK`. push the left encoder once more to exit the menu.
+- before everything else, let's calibrate the CV offset. with **nothing** patched into the CV inputs, power up the module **while holding the left encoder pushed down**. on the display you should first see `L > 0` and (after a second or so) something like: `L > 2047` (unlikely you'll see the exact figure) but unless it's off by more than, say, 50 counts, you're fine. `R > save?`: push the **right** encoder to save; `R > OK`. push the left encoder once more to exit the menu.
 
 - if you don't see a number 2047 +/- 50, something's not right. check the solder joints on the TL074 op amp and, if using the LM4040, whether you soldered it correctly (can you see -5V at the anode?). to further identify what/where things go wrong, in the code/arduino IDE, uncomment lines 270-275 in eurotrash.ino, ie the stuff beginning with
 
  `if (!ADC_cycle) Serial.println(" ||| ");` . upload the sketch again; open the serial monitor. what you **should** see is four streams of values approx. 2047. a value might flip every now and then, but not much. if some value is seriously off or fluctuating wildly, that'll be the issue. identify which ADC pin is off (the pins in question are: 16-19 or A2-A5 -- see [here](https://www.pjrc.com/teensy/pinout.html)); then trace from there (ie the misbehaving pin) to the TL074 op amp etc.
 
+###encoders:
+
+- rotate the left encoder: you should be able to change the file name display in the top line (assuming you have valid files on your SD card); ditto for the right encoder (bottom line). pushing the encoders should allow you change the files (a little dot will show up to indicate the active file); pushing on the active file should make the next menu page appear (start pos); etc. if you can't see any files though there are valid files (wav, name with max. 8 characters) on the card, check everything is ok with your SD card socket. 
+
+###clock inputs:
+
+- patch a clock signal into the left clock input. it should trigger the file. ditto for the right channel input. if not, first thing to check out are your wav files: are their names displayed correctly, but nothing is playing? if so, your headers might be a bit funny ( =  incompatible with the API). try re-exporting the files with audacity (which is 0$ and known to work); next thing to check are the npn transistors.
 
 ###clock outputs:
 
