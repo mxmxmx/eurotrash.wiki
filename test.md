@@ -4,7 +4,7 @@
 
 ###CV inputs:
 
-- before everything else, calibrate the CV offset. files won't play properly otherwise. calibration is easy: with **nothing** patched into the CV inputs, power up the module **while holding the left encoder pushed down**. on the display you should first see `L > 0` and (after a second or so) something like: `L > 2047` (unlikely you'll see the exact figure) but unless it's off by more than, say, 50 counts, you're fine. `R > save?`: push the **right** encoder to save; `R > OK`. push the left encoder once more to exit the menu.
+- before everything else, calibrate the CV offset. files won't play properly otherwise. calibration is easy: with **nothing** patched into the CV inputs, power up the module **while holding the left encoder pushed down**. on the display you should first see `L > 0` and (after a second or so) something like: `L > 2047` (unlikely you'll see the exact figure) but unless it's off by more than, say, 50 counts, you're fine. `R > save?`: push the **right** encoder to save; `R > OK`. push the left encoder once more to exit the menu. power cycle the module.
 
 - if you don't see a number 2047 +/- 50, something's not right. check the solder joints on the TL074 op amp and, if using the LM4040, whether you soldered it correctly (can you see -5V at the anode?). to further identify what/where things go wrong, in the code/arduino IDE, uncomment lines 270-275 in eurotrash.ino, ie the stuff beginning with
 
@@ -20,7 +20,7 @@
 
 ###clock outputs:
 
-- patch the clock outputs into some clockable module, like an ADRS. then patch a clock into the left input. ideally choose a short file and clock it **once** (at any rate, make sure you don't retrigger it before it's not ended). when the file has finished playing, you should see a trigger at the EOF output. repeat for the right channel. check the LM358 and surrounding resistors if that isn't working. **NOTE that presently the EOF clock signal is sent only if the file actually has played until it reached the stop position**; if it's retriggered before that, no clock is put out. if you dislike the behaviour, it'll be easy to change in the firmware. 
+- patch the clock outputs into some clockable module, eg. an ADRS. then patch a clock into the left input. ideally choose a short file and clock it **once** (at any rate, make sure you don't retrigger it before it's not ended). when the file has finished playing, you should see a trigger at the EOF output. repeat for the right channel. check the LM358 and surrounding resistors if that isn't working. **NOTE that presently the EOF clock signal is sent only if the file actually has played until it reached the stop position**; if it's retriggered before that, no clock is put out. if you dislike the behaviour, it'll be easy to change in the firmware. 
 
 ###changing CV inputs to clock inputs:
 
