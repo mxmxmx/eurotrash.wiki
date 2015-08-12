@@ -10,7 +10,7 @@
 
 - put the SD card into the socket. Power up the board. when powering up, eurotrash searches through the SD root directory for valid .wav files. if everything went ok, you should see the first file name appear on the display (in the order they were put onto the SD card).  
 
-- **before you can use the thing, you have to calibrate the CV inputs.** see [here](https://github.com/mxmxmx/eurotrash/wiki/test)
+- **before you can use the thing, you have to calibrate the CV inputs.** see [here](https://github.com/mxmxmx/eurotrash/wiki/test) or go to:
 
 [next](https://github.com/mxmxmx/eurotrash/wiki/test)
 
