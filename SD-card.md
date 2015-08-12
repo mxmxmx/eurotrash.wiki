@@ -12,7 +12,10 @@
 
 - done.
 
-- **there were reports (well, a report) that certain .wav editors generate file headers that are incompatible with the current API.** in this case, you'll see the track name on the display, but the file won't play. in case of doubt, use audacity to generate/re-export your wav files, which is known to work.
+
+==================================
+
+- **there were reports (well, one report) that certain .wav editors generate file headers that are incompatible with the current API.** in this case, you'll see the track name on the display, but the file won't play. in case of doubt, use audacity to generate/re-export your wav files, which is known to work.
 
 [next](https://github.com/mxmxmx/eurotrash/wiki/test)
 
