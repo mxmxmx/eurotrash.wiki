@@ -1,3 +1,5 @@
+## ignore this if you have a recent version of the pcb.
+
 **substituting the 79L05 regulator**. (optional, rev0 only)
 
 This is used as an offset for the CV inputs. A LM4040-5v, being somewhat less noisy, will result in better ADC performance. 
