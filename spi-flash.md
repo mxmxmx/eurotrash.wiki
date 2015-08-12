@@ -1,5 +1,5 @@
 
-- the module supports use of a 16 MB serial flash memory IC, specifically Winbond W25Q128FV (unfortunately, these are wide body SOIC whereas REV 0 boards used a regular SOIC-8 footprint. that's fixed now; however, they can be soldered no problem even onto the somewhat incorrect footprint ... you just have to bend over the legs a little bit, ie bend them towards the body of the IC. easy). as for the parts called "FER", using ~ 10-100R resistors will do. you can also use 0805 ferrites.
+- the module supports use of a 16 MB serial flash memory IC, specifically Winbond W25Q128FV.
 
 - to use it, we use two additional libraries: SerialFlash and 
 play_serial_raw -- also see the [firmware](https://github.com/mxmxmx/eurotrash/wiki/firmware) page. the firmware tries to use the flash by default; it if can't detect one, it'll disable the second bank.
