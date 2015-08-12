@@ -8,7 +8,7 @@
 
 - presently, the file requirements/restrictions are: **16 bit, 44.1KHz stereo or mono**; if stereo, the left channel will be panned hard left; the right channel hard right. so use of mono files is preferred. file **names should comply to the 8.3 standard**, meaning they shouldn’t have names containing more than 8 characters (excluding the '.wav' extension). typically, you'd also want to normalize your files. 
 
-- Put the SD card into the socket. Power up the board. when powering up, eurotrash searches through the SD root directory for valid .wav files. You should see the first file name appear on the display (in the order they were put onto the SD card).  
+- Put the SD card into the socket. Power up the board. when powering up, eurotrash searches through the SD root directory for valid .wav files. if everything is ok, you should see the first file name appear on the display (in the order they were put onto the SD card).  
 
 - done.
 
