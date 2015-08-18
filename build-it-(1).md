@@ -18,7 +18,7 @@ most of this should be straightforward, but watch out for the 0805 parts. it’s
 - finally, the electrolytic caps should all go onto the bottom side, of course (other than indicated); sometimes fritzing acts a little strange, so i had to move them onto the top. Unless indicated otherwise, they should be 10uF. The only exception to is the 10uf cap underneath the teensy;  this can’t be tall in either direction, so best to use a low profile one, or bend it so that it’ll fit underneath the panel.
 - you can ignore the parts labeled “led/pd3” and “LED_R” in the upper left corner.
 
-- the SPI flash is optional. it's somewhat lower latency though, and not expensive, so why not. with the present firmware, the SD latency is somewhere around ~8ms, with flash (shown below) it's roughly ~ 4ms:
+- the SPI flash is optional. it's somewhat lower latency though, and not expensive, so why not. with the present firmware, the total latency when streaming from microSD is somewhere around ~ 8ms, with flash (shown below) it's roughly ~ 4ms:
  
 ![](https://farm6.staticflickr.com/5663/20676043082_1350315bd4_b.jpg)
 
