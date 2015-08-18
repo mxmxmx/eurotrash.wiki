@@ -20,7 +20,7 @@ most of this should be straightforward, but watch out for the 0805 parts. it’s
 
 - the SPI flash is optional. it's somewhat lower latency though, and not expensive, so why not. with the present firmware, the SD latency is somewhere around ~8ms, with flash (shown below) it's roughly ~ 4ms:
  
-![](https://www.flickr.com/photos/mxmlnstdlr/20676043082/sizes/l)
+![](https://farm6.staticflickr.com/5663/20676043082_1350315bd4_b.jpg)
 
 
 
