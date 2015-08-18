@@ -14,3 +14,5 @@
 
 [next](https://github.com/mxmxmx/eurotrash/wiki/test)
 
+- also see the file requirements / instructions re: SPI flash, if using one.
+
