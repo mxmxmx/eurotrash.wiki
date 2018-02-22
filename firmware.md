@@ -1,4 +1,4 @@
-#firmware:
+# firmware:
 
 - **first, let’s test the codec is working.** (the following steps assume you have cut the Vusb trace on the teensy board - see previous page).
 
